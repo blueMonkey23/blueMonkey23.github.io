@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#090d16" />
-    <meta name="description" content="Portfolio của Trần Trọng Chiến (blueMonkey23) — Kỹ sư phần mềm chuyên về Backend, Microservices, API và Hệ thống Dữ liệu." />
+    <meta name="description" content="Portfolio của Trần Trọng Chiến (blueMonkey23) — các dự án OpenCity/DX-OS, GreenMap, backend, ứng dụng dữ liệu và giao diện web có mã nguồn công khai." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Trần Trọng Chiến — Software Engineer Portfolio" />
-    <meta property="og:description" content="Xây dựng giải pháp phần mềm từ kiến trúc dữ liệu và API đến sản phẩm hoàn chỉnh." />
+    <meta property="og:description" content="Khám phá các đóng góp mã nguồn của Trần Trọng Chiến trong OpenCity/DX-OS, GreenMap và các dự án phần mềm khác." />
     <meta property="og:url" content="https://nezu.id.vn/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href="https://nezu.id.vn/" />
@@ -33,7 +33,7 @@
       <div class="container nav-wrap">
         <a class="brand" href="#top" aria-label="Trần Trọng Chiến - Về đầu trang">
           <span class="brand-badge">
-            <span class="brand-monogram">TC</span>
+            <img class="brand-logo" src="image.png" alt="Avatar Trần Trọng Chiến" width="40" height="40" />
             <span class="brand-glow-dot"></span>
           </span>
           <div class="brand-text">
@@ -93,9 +93,9 @@
             </h1>
 
             <p class="hero-desc">
-              Xin chào, mình là <strong>Trần Trọng Chiến</strong> (blueMonkey23). Mình tập trung thiết kế
-              <strong>kiến trúc Backend</strong>, xây dựng <strong>API & Microservices</strong> và phát triển các
-              <strong>ứng dụng dữ liệu</strong> có mã nguồn rõ ràng, có thể kiểm chứng độc lập.
+              Xin chào, mình là <strong>Trần Trọng Chiến</strong> (blueMonkey23). Mình xây dựng
+              <strong>backend, API và ứng dụng dữ liệu</strong>; gần đây đóng góp cho hệ thống
+              <strong>OpenCity/DX-OS</strong> từ lõi quy trình đến giao diện và tích hợp AI.
             </p>
 
             <div class="hero-buttons">
@@ -125,12 +125,12 @@
             <div class="hero-tech-pills">
               <span class="tech-pill-label">TECH STACK:</span>
               <span class="pill">FastAPI</span>
+              <span class="pill">BPMN</span>
               <span class="pill">Node.js</span>
               <span class="pill">Laravel</span>
-              <span class="pill">React</span>
+              <span class="pill">React / TypeScript</span>
               <span class="pill">PostgreSQL</span>
               <span class="pill">Docker</span>
-              <span class="pill">Microservices</span>
             </div>
           </div>
 
@@ -243,14 +243,14 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
         <!-- Metrics bar -->
         <div class="container hero-metrics">
           <div class="metric-card">
-            <span class="metric-num">06+</span>
-            <span class="metric-label">Dự án mã nguồn mở</span>
+            <span class="metric-num">07</span>
+            <span class="metric-label">Dự án tiêu biểu</span>
             <span class="metric-sub">Kiểm chứng trực tiếp trên GitHub</span>
           </div>
           <div class="metric-card">
-            <span class="metric-num">100%</span>
-            <span class="metric-label">Minh bạch đóng góp</span>
-            <span class="metric-sub">Ghi nhận đúng commit & vai trò</span>
+            <span class="metric-num">04</span>
+            <span class="metric-label">Kho mã OpenCity/DX-OS</span>
+            <span class="metric-sub">Core, Backend, Frontend & AI</span>
           </div>
           <div class="metric-card">
             <span class="metric-num">3-Layer</span>
@@ -258,9 +258,9 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
             <span class="metric-sub">Data Layer → API → Client UI</span>
           </div>
           <div class="metric-card">
-            <span class="metric-num">Active</span>
-            <span class="metric-label">Sẵn sàng hợp tác</span>
-            <span class="metric-sub">Full-time, Dự án & Freelance</span>
+            <span class="metric-num">12/2026</span>
+            <span class="metric-label">Đóng góp gần đây</span>
+            <span class="metric-sub">Xem commit trong từng kho mã</span>
           </div>
         </div>
       </section>
@@ -279,8 +279,8 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </h2>
             </div>
             <p class="section-subtitle">
-              Mỗi dự án đều gắn với repository và lịch sử commit công khai, tập trung vào kiến trúc hệ thống,
-              xử lý dữ liệu và khả năng vận hành thực tế.
+              Các dự án được chọn từ mã nguồn và lịch sử commit công khai, tập trung vào hệ thống,
+              xử lý dữ liệu và trải nghiệm người dùng.
             </p>
           </div>
 
@@ -288,32 +288,87 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
           <div class="filter-bar" role="group" aria-label="Bộ lọc dự án theo chuyên môn">
             <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">
               <span>Tất cả dự án</span>
-              <span class="filter-count">6</span>
+              <span class="filter-count">7</span>
             </button>
             <button class="filter-pill" type="button" data-filter="backend" aria-pressed="false">
               <span>Backend & Microservices</span>
-              <span class="filter-count">3</span>
+              <span class="filter-count">4</span>
             </button>
             <button class="filter-pill" type="button" data-filter="web" aria-pressed="false">
-              <span>Web & Dữ liệu mở</span>
-              <span class="filter-count">2</span>
+              <span>Web & Giao diện</span>
+              <span class="filter-count">4</span>
             </button>
             <button class="filter-pill" type="button" data-filter="desktop" aria-pressed="false">
-              <span>Desktop & AI UI</span>
-              <span class="filter-count">2</span>
+              <span>Ứng dụng Desktop</span>
+              <span class="filter-count">1</span>
             </button>
           </div>
 
           <!-- Bento Grid Projects -->
           <div class="bento-grid">
-            
-            <!-- Project 1: GreenMap Backend (Featured Large Card) -->
-            <article class="project-card featured-card" data-category="backend web">
+
+            <!-- Project 1: OpenCity / DX-OS (team project, verified commits) -->
+            <article class="project-card featured-card opencity-card" data-category="backend web">
+              <div class="spotlight" aria-hidden="true"></div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="badge badge-accent">DỰ ÁN NHÓM · 2026</span>
+                  <span class="card-id">#01 • MỚI NHẤT</span>
+                </div>
+                <h3 class="card-title">OpenCity / DX-OS</h3>
+                <p class="card-desc">
+                  Nền tảng dịch vụ đô thị gồm lõi DX-OS, backend FastAPI, cổng thông tin React và dịch vụ AI riêng.
+                  Trong các commit của mình: xây dựng runtime quy trình BPMN, quản trị người dùng theo tenant,
+                  chuỗi audit có chữ ký và phân tích dữ liệu Parquet; kết nối các luồng nghiệp vụ từ API đến giao diện.
+                </p>
+                <ul class="project-highlights">
+                  <li>Core: gói quy trình BPMN, phân quyền tenant và xử lý tệp.</li>
+                  <li>OpenCity: API dữ liệu đô thị, giao diện quản trị và mô phỏng giao thông.</li>
+                  <li>AI service: bổ sung API cung cấp khả năng phân loại tư vấn.</li>
+                </ul>
+                <div class="tech-stack-list">
+                  <span class="tech-tag">Python / FastAPI</span>
+                  <span class="tech-tag">React / TypeScript</span>
+                  <span class="tech-tag">BPMN</span>
+                  <span class="tech-tag">Keycloak</span>
+                  <span class="tech-tag">Parquet</span>
+                  <span class="tech-tag">Docker</span>
+                </div>
+                <div class="project-repo-links" aria-label="Mã nguồn OpenCity và DX-OS">
+                  <a href="https://github.com/HouHackathon-CHP/dxos-core" target="_blank" rel="noopener noreferrer">DX-OS Core ↗</a>
+                  <a href="https://github.com/HouHackathon-CHP/opencity-backend" target="_blank" rel="noopener noreferrer">Backend ↗</a>
+                  <a href="https://github.com/HouHackathon-CHP/opencity-frontend" target="_blank" rel="noopener noreferrer">Frontend ↗</a>
+                  <a href="https://github.com/HouHackathon-CHP/opencity-ai" target="_blank" rel="noopener noreferrer">AI service ↗</a>
+                </div>
+              </div>
+              <div class="card-visual visual-opencity" aria-hidden="true">
+                <div class="opencity-diagram">
+                  <div class="opencity-diagram-head">
+                    <span>OPEN CITY / DX-OS</span><span class="opencity-live-dot"></span>
+                  </div>
+                  <div class="opencity-core-node">
+                    <span class="opencity-node-kicker">LAYER 01 · PLATFORM</span>
+                    <strong>DX-OS CORE</strong>
+                    <small>BPMN · Identity · Audit · Data</small>
+                  </div>
+                  <div class="opencity-connector"></div>
+                  <div class="opencity-service-grid">
+                    <div><span>02 / API</span><strong>OpenCity Backend</strong><small>FastAPI · Dữ liệu đô thị</small></div>
+                    <div><span>03 / UI</span><strong>Citizen Portal</strong><small>React · Quản trị tenant</small></div>
+                    <div><span>04 / AI</span><strong>AI Service</strong><small>Phân loại tư vấn</small></div>
+                  </div>
+                  <div class="opencity-diagram-foot">4 KHO MÃ · ĐÓNG GÓP CÓ THỂ KIỂM CHỨNG</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: GreenMap Backend (Featured Large Card) -->
+            <article class="project-card featured-card" data-category="backend">
               <div class="spotlight" aria-hidden="true"></div>
               <div class="card-content">
                 <div class="card-meta">
                   <span class="badge badge-accent">DỰ ÁN NHÓM · BACKEND CỐT LÕI</span>
-                  <span class="card-id">#01 • FEATURED</span>
+                  <span class="card-id">#02 • FEATURED</span>
                 </div>
                 <h3 class="card-title">GreenMap Backend</h3>
                 <p class="card-desc">
@@ -366,7 +421,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </div>
             </article>
 
-            <!-- Project 2: Circle K Microservices Demo -->
+            <!-- Project 3: Circle K Microservices Demo -->
             <article class="project-card" data-category="backend web">
               <div class="spotlight" aria-hidden="true"></div>
               <div class="card-visual visual-microservices" aria-hidden="true">
@@ -392,7 +447,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               <div class="card-content">
                 <div class="card-meta">
                   <span class="badge">FULL STACK · KIẾN TRÚC PHÂN TÁN</span>
-                  <span class="card-id">#02</span>
+                  <span class="card-id">#03</span>
                 </div>
                 <h3 class="card-title">Circle K Microservices Demo</h3>
                 <p class="card-desc">
@@ -418,7 +473,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </div>
             </article>
 
-            <!-- Project 3: CultureLinkVN -->
+            <!-- Project 4: CultureLinkVN -->
             <article class="project-card" data-category="web">
               <div class="spotlight" aria-hidden="true"></div>
               <div class="card-visual visual-gis" aria-hidden="true">
@@ -444,7 +499,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               <div class="card-content">
                 <div class="card-meta">
                   <span class="badge">WEB GIS · DỮ LIỆU MỞ</span>
-                  <span class="card-id">#03</span>
+                  <span class="card-id">#04</span>
                 </div>
                 <h3 class="card-title">CultureLinkVN</h3>
                 <p class="card-desc">
@@ -470,7 +525,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </div>
             </article>
 
-            <!-- Project 4: Task & Progress REST API -->
+            <!-- Project 5: Task & Progress REST API -->
             <article class="project-card" data-category="backend">
               <div class="spotlight" aria-hidden="true"></div>
               <div class="card-visual visual-api" aria-hidden="true">
@@ -494,7 +549,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               <div class="card-content">
                 <div class="card-meta">
                   <span class="badge">BACKEND API · LARAVEL</span>
-                  <span class="card-id">#04</span>
+                  <span class="card-id">#05</span>
                 </div>
                 <h3 class="card-title">Task & Progress REST API</h3>
                 <p class="card-desc">
@@ -520,7 +575,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </div>
             </article>
 
-            <!-- Project 5: Quản lý nhân khẩu -->
+            <!-- Project 6: Quản lý nhân khẩu -->
             <article class="project-card" data-category="desktop">
               <div class="spotlight" aria-hidden="true"></div>
               <div class="card-visual visual-desktop" aria-hidden="true">
@@ -546,7 +601,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               <div class="card-content">
                 <div class="card-meta">
                   <span class="badge">DESKTOP APP · C# / .NET</span>
-                  <span class="card-id">#05</span>
+                  <span class="card-id">#06</span>
                 </div>
                 <h3 class="card-title">Phần Mềm Quản Lý Nhân Khẩu</h3>
                 <p class="card-desc">
@@ -572,8 +627,8 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </div>
             </article>
 
-            <!-- Project 6: AI Photo Restoration App -->
-            <article class="project-card" data-category="desktop web">
+            <!-- Project 7: AI Photo Restoration App -->
+            <article class="project-card" data-category="web">
               <div class="spotlight" aria-hidden="true"></div>
               
               <!-- Interactive Before/After Comparison Visualizer -->
@@ -616,7 +671,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               <div class="card-content">
                 <div class="card-meta">
                   <span class="badge">FRONTEND UI · NGUYÊN MẪU TƯƠNG TÁC</span>
-                  <span class="card-id">#06</span>
+                  <span class="card-id">#07</span>
                 </div>
                 <h3 class="card-title">AI Photo Restoration UI</h3>
                 <p class="card-desc">
@@ -675,7 +730,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
               </h2>
             </div>
             <p class="section-subtitle">
-              Phương pháp tiếp cận xuyên suốt: từ tổ chức dữ liệu, thiết kế hệ thống API có tính chịu tải đến hoàn thiện giao diện ứng dụng.
+              Từ lõi quy trình và dịch vụ API đến dữ liệu đô thị, giao diện web và ứng dụng desktop.
             </p>
           </div>
 
@@ -694,12 +749,12 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
                 <span class="cap-step">LAYER 01</span>
               </div>
               <h3>Backend & Hệ Thống Phân Tán</h3>
-              <p>Thiết kế và cài đặt các dịch vụ backend hiệu năng cao, API Gateway điều hướng thông minh và bảo mật dữ liệu người dùng.</p>
+              <p>Xây dựng dịch vụ backend, API Gateway và quy trình nghiệp vụ có phân quyền trong các dự án nhóm và cá nhân.</p>
               <ul class="cap-features">
-                <li><span>FastAPI & Python</span>: Endpoint phi đồng bộ, tài liệu OpenAPI tự động.</li>
-                <li><span>Express & Node.js</span>: Microservices gateway, middleware và định tuyến.</li>
-                <li><span>Laravel & PHP</span>: RESTful API chuẩn mực, ORM Eloquent, validation.</li>
-                <li><span>Triển khai</span>: Docker, Docker Compose, môi trường Linux.</li>
+                <li><span>FastAPI & Python</span>: API cho GreenMap và OpenCity.</li>
+                <li><span>DX-OS Core</span>: Runtime BPMN, quản trị người dùng theo tenant và Keycloak.</li>
+                <li><span>Express & Laravel</span>: Gateway dịch vụ bán lẻ và REST API quản lý công việc.</li>
+                <li><span>Triển khai</span>: Docker, Docker Compose và kiểm thử luồng tích hợp.</li>
               </ul>
             </div>
 
@@ -716,12 +771,12 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
                 <span class="cap-step">LAYER 02</span>
               </div>
               <h3>Dữ Liệu & Tích Hợp Hệ Thống</h3>
-              <p>Mô hình hóa dữ liệu quan hệ, tích hợp các chuẩn dữ liệu mở quốc tế và cơ chế trao đổi ngữ cảnh thời gian thực.</p>
+              <p>Làm việc với dữ liệu quan hệ, dữ liệu mở, quan trắc đô thị và các bản ghi phục vụ kiểm toán.</p>
               <ul class="cap-features">
                 <li><span>Cơ sở dữ liệu quan hệ</span>: PostgreSQL, MySQL, Microsoft SQL Server.</li>
                 <li><span>IoT & Smart City</span>: Orion-LD Context Broker, NGSI-LD entities sync.</li>
-                <li><span>Dữ liệu mở (Open Data)</span>: Wikidata SPARQL queries, OpenAQ integration.</li>
-                <li><span>Tối ưu hóa</span>: Truy vấn quan hệ, index bảng, schema normalization.</li>
+                <li><span>Dữ liệu mở</span>: Wikidata SPARQL và dữ liệu quan trắc chất lượng không khí.</li>
+                <li><span>DX-OS Data</span>: Chuỗi audit có chữ ký và dữ liệu phân tích Parquet.</li>
               </ul>
             </div>
 
@@ -738,11 +793,11 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
                 <span class="cap-step">LAYER 03</span>
               </div>
               <h3>Giao Diện & Ứng Dụng Client</h3>
-              <p>Xây dựng giao diện web tương tác cao, bản đồ GIS số hóa và các ứng dụng quản lý doanh nghiệp trên desktop.</p>
+              <p>Xây dựng giao diện cổng dịch vụ, bản đồ tương tác và ứng dụng quản lý dữ liệu trên desktop.</p>
               <ul class="cap-features">
-                <li><span>Frontend Web</span>: React, TypeScript, Vite, Modern CSS/Tailwind.</li>
-                <li><span>Bản đồ số GIS</span>: Leaflet.js, bản đồ tương tác, marker clustering.</li>
-                <li><span>Trực quan dữ liệu</span>: Chart.js, báo cáo biểu đồ thời gian thực.</li>
+                <li><span>Frontend Web</span>: React, TypeScript, Vite và giao diện quản trị tenant.</li>
+                <li><span>Bản đồ số</span>: Leaflet.js, bộ lọc và cụm điểm đánh dấu.</li>
+                <li><span>Trực quan dữ liệu</span>: Chart.js và trang mô phỏng giao thông.</li>
                 <li><span>Ứng dụng Desktop</span>: C# Windows Forms, quản lý cơ sở dữ liệu nội bộ.</li>
               </ul>
             </div>
@@ -822,7 +877,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
                     </div>
                     <div class="method-details">
                       <span class="method-label">Email trực tiếp</span>
-                      <strong class="method-val">trantrongchien05@gmail.com</strong>
+                      <strong class="method-val">trantrongchien05@<wbr>gmail.com</strong>
                     </div>
                     <button class="btn btn-sm btn-outline copy-email-btn" type="button" data-email="trantrongchien05@gmail.com" aria-label="Sao chép email">
                       Copy
@@ -837,7 +892,7 @@ app.listen(<span class="c-num">8000</span>, () =&gt; console.log(<span class="c-
                     </div>
                     <div class="method-details">
                       <span class="method-label">GitHub</span>
-                      <strong class="method-val">github.com/blueMonkey23</strong>
+                      <strong class="method-val">github.com/<wbr>blueMonkey23</strong>
                     </div>
                     <a class="btn btn-sm btn-outline" href="https://github.com/blueMonkey23" target="_blank" rel="noopener noreferrer">
                       Ghé thăm

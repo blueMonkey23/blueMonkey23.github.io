@@ -176,6 +176,14 @@ button {
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 9px;
+  display: block;
+}
 .brand-monogram {
   font-family: var(--font-sans);
   font-weight: 800;
@@ -884,6 +892,51 @@ button {
   text-decoration: underline;
 }
 
+/* OpenCity project: concise source links and architecture illustration */
+.project-highlights {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin: 0 0 24px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+.project-highlights li {
+  position: relative;
+  padding-left: 18px;
+}
+.project-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+}
+.project-repo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+.project-repo-links a {
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-radius: 8px;
+  padding: 7px 10px;
+  color: var(--accent-sky);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.project-repo-links a:hover,
+.project-repo-links a:focus-visible {
+  border-color: var(--accent-sky);
+  background: rgba(56, 189, 248, 0.09);
+}
+
 /* ==========================================================================
    PROJECT VISUAL MOCKUPS (HTML/CSS ART & DIAGRAMS)
    ========================================================================== */
@@ -902,6 +955,98 @@ button {
   border-left: 1px solid var(--border-subtle);
   height: 100%;
   min-height: 420px;
+}
+
+.visual-opencity {
+  padding: 30px;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(56, 189, 248, 0.18), transparent 55%),
+    linear-gradient(150deg, #081525, #07101c 72%, #0b1721);
+}
+.opencity-diagram {
+  width: min(100%, 480px);
+  padding: 22px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 16px;
+  background: rgba(7, 17, 30, 0.72);
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.3);
+  font-family: var(--font-mono);
+}
+.opencity-diagram-head,
+.opencity-diagram-foot {
+  color: #8daabf;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+}
+.opencity-diagram-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.opencity-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.8);
+}
+.opencity-core-node {
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px;
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  border-radius: 12px;
+  background: linear-gradient(110deg, rgba(16, 185, 129, 0.15), rgba(56, 189, 248, 0.08));
+  color: var(--text-primary);
+}
+.opencity-node-kicker,
+.opencity-service-grid span {
+  font-size: 0.63rem;
+  color: var(--accent-emerald-light);
+  letter-spacing: 0.04em;
+}
+.opencity-core-node strong {
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+}
+.opencity-core-node small,
+.opencity-service-grid small {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+.opencity-connector {
+  width: 1px;
+  height: 22px;
+  margin: 0 auto;
+  background: linear-gradient(var(--accent-emerald), var(--accent-sky));
+}
+.opencity-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.opencity-service-grid > div {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  min-width: 0;
+  min-height: 105px;
+  padding: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-radius: 9px;
+  background: rgba(14, 32, 49, 0.75);
+}
+.opencity-service-grid strong {
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.opencity-diagram-foot {
+  margin-top: 18px;
+  text-align: center;
 }
 
 /* Visual 1: GreenMap Radar & IoT Node */
@@ -1984,13 +2129,24 @@ button {
    ========================================================================== */
 @media (max-width: 1080px) {
   .hero-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 40px;
+  }
+  .hero-content,
+  .hero-console-wrap {
+    min-width: 0;
   }
   .hero-console-wrap {
     max-width: 600px;
     margin: 0 auto;
     width: 100%;
+  }
+  .console-header,
+  .console-footer {
+    flex-wrap: wrap;
+  }
+  .console-tabs {
+    max-width: 100%;
   }
   .featured-card {
     grid-template-columns: 1fr;
@@ -2000,6 +2156,10 @@ button {
     border-bottom: 1px solid var(--border-subtle);
     height: 320px;
     min-height: auto;
+  }
+  .opencity-card .card-visual {
+    height: auto;
+    min-height: 380px;
   }
   .hero-metrics {
     grid-template-columns: repeat(2, 1fr);
@@ -2012,7 +2172,11 @@ button {
     gap: 30px;
   }
   .contact-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact-info,
+  .contact-cta-box {
+    min-width: 0;
   }
   .footer-tech {
     display: none;
@@ -2059,6 +2223,9 @@ button {
   .bento-grid {
     grid-template-columns: 1fr;
   }
+  .opencity-card .card-content {
+    padding: 28px;
+  }
   .section-header {
     grid-template-columns: 1fr;
     gap: 16px;
@@ -2070,9 +2237,42 @@ button {
   .contact-card {
     padding: 34px 24px;
   }
+  .method-card {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .method-icon {
+    flex: 0 0 40px;
+    margin-right: 0;
+  }
+  .method-details {
+    min-width: 0;
+    flex: 1 1 calc(100% - 50px);
+  }
+  .method-val {
+    overflow-wrap: normal;
+  }
+  .method-card .btn {
+    margin-left: 50px;
+  }
   .footer-wrap {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 520px) {
+  .opencity-card .card-visual {
+    padding: 18px;
+  }
+  .opencity-diagram {
+    padding: 16px;
+  }
+  .opencity-service-grid {
+    grid-template-columns: 1fr;
+  }
+  .opencity-service-grid > div {
+    min-height: auto;
   }
 }
 
